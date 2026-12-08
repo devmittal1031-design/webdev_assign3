@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A student developer portfolio showcasing skills, projects, and ways to get in touch.">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Dev Mittal | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap container">
+      <a class="brand" href="#home" aria-label="Dev Mittal home"><span class="brand-mark">A</span><span>alex<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR LEARNING & COLLABORATION</p>
+        <h1 id="hero-title">Hey, I'm <span class="name-highlight">Dev Mittal</span><br>a <span class="changing-text">Full Stack Developer.</span></h1>
+        <p class="hero-description">A curious computer science student turning ideas into useful, thoughtful digital experiences. Currently learning, creating, and growing one project at a time.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-meta"><span>BASED IN GURUGRAM</span><span class="meta-divider"></span><span>OPEN TO OPPORTUNITIES</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrated profile portrait">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="portrait-card">
+          <svg class="portrait" viewBox="0 0 360 400" role="img" aria-labelledby="portrait-title">
+            <title id="portrait-title">Illustration of a friendly developer</title>
+            <defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e3eaff"/><stop offset="1" stop-color="#fbded7"/></linearGradient><linearGradient id="shirt" x1="0" x2="1"><stop stop-color="#304b9a"/><stop offset="1" stop-color="#172a5a"/></linearGradient></defs>
+            <rect width="360" height="400" rx="32" fill="url(#bg)"/><circle cx="287" cy="76" r="31" fill="#fff" opacity=".52"/><circle cx="69" cy="302" r="22" fill="#fff" opacity=".45"/>
+            <path d="M73 400c7-78 43-119 107-119s101 41 107 119H73Z" fill="url(#shirt)"/><path d="m143 291 37 47 38-47 22 18-27 91h-66l-26-91 22-18Z" fill="#fff"/><path d="m162 329 18 19 18-19-8 71h-21l-7-71Z" fill="#e87863"/>
+            <rect x="161" y="252" width="39" height="59" rx="17" fill="#d99476"/><ellipse cx="181" cy="177" rx="77" ry="93" fill="#f1b99c"/><path d="M106 179c-10-73 22-116 81-116 58 0 83 35 77 100-12-7-22-21-27-39-29 28-75 37-130 36v19Z" fill="#253451"/><path d="M109 178c-2 58 27 102 72 102 44 0 73-43 76-98-24-3-44-19-54-41-20 23-54 38-94 37Z" fill="#f1b99c"/><path d="M148 184c7-5 15-5 22 0M192 184c7-5 15-5 22 0" fill="none" stroke="#704c43" stroke-width="5" stroke-linecap="round"/><path d="M162 220c12 10 27 10 39 0" fill="none" stroke="#ad5e58" stroke-width="5" stroke-linecap="round"/><path d="M115 169c10-48 44-68 88-66 26 1 43 13 55 29-1-51-33-77-80-77-54 0-83 38-76 114l13 0Z" fill="#253451"/>
+          </svg>
+          <div class="portrait-caption"><span class="caption-icon">✳</span><span>Always building<br><strong>something new</strong></span></div>
+        </div>
+        <div class="float-tag tag-code"><span>&lt;/&gt;</span> code with care</div><div class="float-tag tag-spark">✦</div>
+      </div>
+    </section>
+    <section class="about section-pad" id="about" aria-labelledby="about-title"><div class="container about-grid"><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2 id="about-title">Curious by nature.<br><span class="muted-heading">Developer by choice.</span></h2></div><div class="about-copy"><p>I'm a student developer who enjoys making the web feel a little more useful and a lot more human. I like learning how things work, then putting that knowledge into small projects people can actually use.</p><p>Right now, I'm strengthening my front-end foundations and exploring the tools that help turn a good idea into a polished experience. Outside the browser, you'll usually find me sketching ideas or learning something new.</p><a class="text-link" href="#contact">A bit more about my journey <span aria-hidden="true">↗</span></a></div></div></section>
+    <section class="skills section-pad" id="skills" aria-labelledby="skills-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">TOOLS IN MY TOOLKIT</p><h2 id="skills-title">Learning by <span class="muted-heading">building.</span></h2></div><p class="section-note">A growing set of skills for creating<br>responsive, accessible experiences.</p></div><div class="skills-grid">
+      <article class="skill-card"><span class="skill-number">01</span><span class="skill-icon icon-blue">{ }</span><h3>Frontend</h3><p>Building clean, responsive interfaces with modern web foundations.</p><div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></article>
+      <article class="skill-card"><span class="skill-number">02</span><span class="skill-icon icon-peach">▦</span><h3>Design & layout</h3><p>Turning page ideas into accessible layouts that work on every screen.</p><div class="skill-tags"><span>Flexbox</span><span>CSS Grid</span><span>Responsive UI</span></div></article>
+      <article class="skill-card"><span class="skill-number">03</span><span class="skill-icon icon-lilac">⌘</span><h3>Tools & workflow</h3><p>Keeping projects organised and improving them with every iteration.</p><div class="skill-tags"><span>Git & GitHub</span><span>VS Code</span><span>Debugging</span></div></article>
+    </div></div></section>
+    <section class="projects section-pad" id="projects" aria-labelledby="projects-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">A FEW THINGS I'VE MADE</p><h2 id="projects-title">Selected <span class="muted-heading">projects.</span></h2></div><p class="section-note">Small experiments today.<br>Better ideas tomorrow.</p></div><div class="project-grid">
+      <article class="project-card"><div class="project-art art-dashboard"><div class="mock-window"><div class="mock-top"><i></i><i></i><i></i><span>focusflow.app</span></div><div class="mock-body"><div class="mock-sidebar"></div><div class="mock-content"><b>Good morning ☀</b><small>Your week at a glance</small><div class="mock-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="mock-lines"><i></i><i></i><i></i></div></div></div></div><span class="art-label">01 — PRODUCTIVITY</span></div><div class="project-info"><div><h3>FocusFlow</h3><p>A calm weekly planner concept for making room for focused work.</p><div class="project-tags"><span>HTML</span><span>CSS Grid</span><span>JavaScript</span></div></div><a class="project-link" href="#contact" aria-label="Ask me about FocusFlow">↗</a></div></article>
+      <article class="project-card"><div class="project-art art-weather"><div class="weather-card"><div class="weather-top"><span>YOUR CITY</span><span>•••</span></div><div class="weather-main"><div><strong>24°</strong><small>Partly cloudy</small></div><span class="sun-cloud">☀</span></div><div class="weather-bottom"><span>Feels like 26°</span><span>Wind 8 km/h</span></div></div><span class="art-label">02 — EVERYDAY WEB</span></div><div class="project-info"><div><h3>Little Weather</h3><p>A friendly weather dashboard concept with clear, glanceable details.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>Responsive design</span></div></div><a class="project-link" href="#contact" aria-label="Ask me about Little Weather">↗</a></div></article>
+      <article class="project-card"><div class="project-art art-notes"><div class="notes-board"><span class="note note-one">Make it<br><b>simple.</b> ✦</span><span class="note note-two">One step<br>at a time ↗</span><span class="note note-three">Ideas are<br>everywhere.</span><span class="notes-scribble">✎</span></div><span class="art-label">03 — CREATIVE TOOLS</span></div><div class="project-info"><div><h3>Note to Self</h3><p>A bright little notes board concept for capturing ideas on the go.</p><div class="project-tags"><span>JavaScript</span><span>CSS</span><span>UI design</span></div></div><a class="project-link" href="#contact" aria-label="Ask me about Note to Self">↗</a></div></article>
+    </div><p class="project-disclaimer">These are sample portfolio concepts. Replace them with your own project links and screenshots before publishing.</p></div></section>
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title"><div class="container contact-wrap"><div class="contact-copy"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2 id="contact-title">Let's make<br><span>something good.</span></h2><p>Have a question, an idea, or just want to say hello? Send a note and let's start a conversation.</p><a class="contact-email" href="mailto:devmittal1031@gmail.com">devmittal1031@gmail.com <span aria-hidden="true">↗</span></a></div><form class="contact-form" id="contact-form"><div class="form-heading"><span>✳</span><div><strong>Drop me a note</strong><small>I usually reply within a couple of days.</small></div></div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="e.g. Sam Taylor" required><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="sam@example.com" required><label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="Tell me what's on your mind..." required></textarea><button class="button button-primary submit-button" type="submit">Send a message <span aria-hidden="true">↗</span></button><p class="form-status" id="form-status" aria-live="polite">This demo form shows a confirmation in your browser. It does not send or store messages.</p></form></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">A</span><span>alex<span class="brand-dot">.</span></span></a><span>Designed & built with care <span class="footer-heart">♥</span></span><span>© <span id="year">2026</span> Dev Mittal</span><a class="back-top" href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
+
+
+
